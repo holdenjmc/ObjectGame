@@ -46,17 +46,15 @@ class Trash {
       pos.add(vel);
     }
   }
-
-
   void display() {
-
+    // trash shadow
     if (state == 0) {
       fill(130);
       noStroke();
       ellipse(targetX, targetY, 20, 20);
     }
 
-
+    // draw the trash
     fill(40);
     stroke(0);
     rect(pos.x - 15, pos.y - 15, 30, 30);
